@@ -29,7 +29,7 @@ Each sensor connects on its own dedicated SDI-12 data line with individual level
 
 ## Schematic
 
-<img src="screenshots/schematic.png" width="800"/>
+![Schematic](screenshots/schematic.png)
 
 [Download full schematic (PDF)](schematic.pdf)
 
